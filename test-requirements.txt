@@ -1,1 +1,1 @@
-odoo-addon-base_comment_template @ git+https://github.com/OCA/reporting-engine.git@refs/pull/1219/head#subdirectory=base_comment_template
+odoo-addon-base_comment_template @ git+https://github.com/Jarsa/reporting-engine.git@20.0#subdirectory=base_comment_template
